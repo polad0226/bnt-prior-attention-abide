@@ -1,0 +1,13 @@
+# Prior-biased BNT: same architecture as bnt.yaml, plus attention priors
+name: PriorBNT
+sizes: [360, 100]  # first entry is overwritten with the node count (200)
+pooling: [false, true]
+pos_encoding: none
+orthogonal: true
+freeze_center: true
+project_assignment: true
+pos_embed_dim: 360
+use_lambda: true     # lambda * FC(i,j)
+use_mu: true         # mu * [same network]
+use_pair: false      # optional 8x8 network-pair bias
+community_path: /home/users/hdemirhan1/Projects/abide/folds/community_200.npy

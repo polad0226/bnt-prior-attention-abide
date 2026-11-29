@@ -1,0 +1,45 @@
+--- source/components/lr_scheduler.py.orig	2026-11-05 19:04:06.705519739 +0000
++++ source/components/lr_scheduler.py	2026-11-05 19:04:06.749162966 +0000
+@@ -48,7 +48,7 @@
+                 self.lr = base_lr * lr_config.lr_decay ** epoch
+ 
+         for param_group in optimizer.param_groups:
+-            param_group['lr'] = self.lr
++            param_group['lr'] = self.lr * param_group.get('lr_scale', 1.0)
+ 
+ 
+ def lr_scheduler_factory(lr_configs: List[DictConfig], cfg: DictConfig) -> List[LRScheduler]:
+--- source/components/optimizer.py.orig	2026-11-05 19:04:06.713753138 +0000
++++ source/components/optimizer.py	2026-11-05 19:04:06.752441933 +0000
+@@ -61,7 +61,12 @@
+                                           match_rule=optimizer_config.match_rule,
+                                           except_rule=optimizer_config.except_rule)
+     else:
+-        params = list(model.parameters())
++        named = list(model.named_parameters())
++        prior = [p for n, p in named if 'prior_' in n]
++        params = [{'params': [p for n, p in named if 'prior_' not in n]}]
++        if prior:
++            params.append({'params': prior, 'weight_decay': 0.0,
++                           'lr_scale': float(optimizer_config.get('prior_lr_scale', 1.0))})
+         logging.info(f'Parameters [normal] length [{len(params)}]')
+ 
+     parameters['params'] = params
+--- source/models/brainnetcnn.py.orig	2026-11-05 19:19:56.190104623 +0000
++++ source/models/brainnetcnn.py	2026-11-05 19:19:56.200796394 +0000
+@@ -41,12 +41,12 @@
+         out = F.leaky_relu(self.e2econv2(out), negative_slope=0.33)
+         out = F.leaky_relu(self.E2N(out), negative_slope=0.33)
+         out = F.dropout(F.leaky_relu(
+-            self.N2G(out), negative_slope=0.33), p=0.5)
++            self.N2G(out), negative_slope=0.33), p=0.5, training=self.training)
+         out = out.view(out.size(0), -1)
+         out = F.dropout(F.leaky_relu(
+-            self.dense1(out), negative_slope=0.33), p=0.5)
++            self.dense1(out), negative_slope=0.33), p=0.5, training=self.training)
+         out = F.dropout(F.leaky_relu(
+-            self.dense2(out), negative_slope=0.33), p=0.5)
++            self.dense2(out), negative_slope=0.33), p=0.5, training=self.training)
+         out = F.leaky_relu(self.dense3(out), negative_slope=0.33)
+ 
+         return out

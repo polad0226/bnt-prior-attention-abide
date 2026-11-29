@@ -1,0 +1,27 @@
+/bin/bash: /sysapps/ubuntu-applications/miniconda/25.5.1/miniconda3/lib/libtinfo.so.6: no version information available (required by /bin/bash)
+/home/users/hdemirhan1/.local/lib/python3.9/site-packages/hydra/_internal/defaults_list.py:251: UserWarning: In 'config': Defaults list is missing `_self_`. See https://hydra.cc/docs/upgrades/1.0_to_1.1/default_composition_order for more information
+  warnings.warn(msg, UserWarning)
+/home/users/hdemirhan1/.local/lib/python3.9/site-packages/torch/nn/_reduction.py:42: UserWarning: size_average and reduce args will be deprecated, please use reduction='sum' instead.
+  warnings.warn(warning.format(ret))
+[2026-11-05 19:05:35,029][optimizer.py][L70][INFO] Parameters [normal] length [2]
+[2026-11-05 19:05:35,030][training.py][L29][INFO] #model params: 3980906
+[2026-11-05 19:05:42,580][training.py][L155][INFO] Epoch[0/20] | Train Loss: 11.096 | Train Accuracy: 27.415% | Test Loss: 10.801 | Test Accuracy: 47.000% | Val AUC:0.5881 | Test AUC:0.5540 | Test Sen:1.0000 | LR:0.0001
+[2026-11-05 19:05:43,097][training.py][L155][INFO] Epoch[1/20] | Train Loss: 11.089 | Train Accuracy: 27.131% | Test Loss: 10.805 | Test Accuracy: 47.000% | Val AUC:0.7430 | Test AUC:0.6202 | Test Sen:1.0000 | LR:0.0001
+[2026-11-05 19:05:43,630][training.py][L155][INFO] Epoch[2/20] | Train Loss: 10.624 | Train Accuracy: 35.938% | Test Loss: 10.429 | Test Accuracy: 59.000% | Val AUC:0.7568 | Test AUC:0.6443 | Test Sen:0.7660 | LR:0.0001
+[2026-11-05 19:05:44,102][training.py][L155][INFO] Epoch[3/20] | Train Loss: 9.204 | Train Accuracy: 42.898% | Test Loss: 9.985 | Test Accuracy: 61.000% | Val AUC:0.7863 | Test AUC:0.7110 | Test Sen:0.2553 | LR:0.0001
+[2026-11-05 19:05:44,570][training.py][L155][INFO] Epoch[4/20] | Train Loss: 8.926 | Train Accuracy: 37.642% | Test Loss: 9.670 | Test Accuracy: 69.000% | Val AUC:0.8116 | Test AUC:0.7226 | Test Sen:0.7021 | LR:0.0001
+[2026-11-05 19:05:45,040][training.py][L155][INFO] Epoch[5/20] | Train Loss: 7.439 | Train Accuracy: 45.312% | Test Loss: 9.983 | Test Accuracy: 59.000% | Val AUC:0.7946 | Test AUC:0.7354 | Test Sen:0.2979 | LR:0.0001
+[2026-11-05 19:05:45,506][training.py][L155][INFO] Epoch[6/20] | Train Loss: 6.696 | Train Accuracy: 51.847% | Test Loss: 10.239 | Test Accuracy: 69.000% | Val AUC:0.8236 | Test AUC:0.7310 | Test Sen:0.8298 | LR:0.0001
+[2026-11-05 19:05:45,973][training.py][L155][INFO] Epoch[7/20] | Train Loss: 5.688 | Train Accuracy: 53.835% | Test Loss: 9.833 | Test Accuracy: 63.000% | Val AUC:0.8330 | Test AUC:0.7298 | Test Sen:0.5319 | LR:0.0001
+[2026-11-05 19:05:46,444][training.py][L155][INFO] Epoch[8/20] | Train Loss: 5.292 | Train Accuracy: 53.977% | Test Loss: 10.589 | Test Accuracy: 65.000% | Val AUC:0.8039 | Test AUC:0.7017 | Test Sen:0.7447 | LR:0.0001
+[2026-11-05 19:05:46,908][training.py][L155][INFO] Epoch[9/20] | Train Loss: 5.473 | Train Accuracy: 52.841% | Test Loss: 9.956 | Test Accuracy: 69.000% | Val AUC:0.8121 | Test AUC:0.7246 | Test Sen:0.7234 | LR:0.0001
+[2026-11-05 19:05:47,373][training.py][L155][INFO] Epoch[10/20] | Train Loss: 4.925 | Train Accuracy: 55.682% | Test Loss: 10.328 | Test Accuracy: 61.000% | Val AUC:0.8083 | Test AUC:0.7250 | Test Sen:0.4468 | LR:0.0000
+[2026-11-05 19:05:47,838][training.py][L155][INFO] Epoch[11/20] | Train Loss: 4.866 | Train Accuracy: 51.136% | Test Loss: 10.192 | Test Accuracy: 69.000% | Val AUC:0.8127 | Test AUC:0.7298 | Test Sen:0.6383 | LR:0.0000
+[2026-11-05 19:05:48,305][training.py][L155][INFO] Epoch[12/20] | Train Loss: 4.663 | Train Accuracy: 52.273% | Test Loss: 10.727 | Test Accuracy: 66.000% | Val AUC:0.8108 | Test AUC:0.7202 | Test Sen:0.6809 | LR:0.0000
+[2026-11-05 19:05:48,774][training.py][L155][INFO] Epoch[13/20] | Train Loss: 4.950 | Train Accuracy: 50.284% | Test Loss: 10.847 | Test Accuracy: 67.000% | Val AUC:0.8145 | Test AUC:0.7162 | Test Sen:0.7447 | LR:0.0000
+[2026-11-05 19:05:49,239][training.py][L155][INFO] Epoch[14/20] | Train Loss: 4.402 | Train Accuracy: 54.545% | Test Loss: 9.768 | Test Accuracy: 67.000% | Val AUC:0.8073 | Test AUC:0.7286 | Test Sen:0.7234 | LR:0.0000
+[2026-11-05 19:05:49,705][training.py][L155][INFO] Epoch[15/20] | Train Loss: 4.007 | Train Accuracy: 56.250% | Test Loss: 10.887 | Test Accuracy: 64.000% | Val AUC:0.8091 | Test AUC:0.7226 | Test Sen:0.6383 | LR:0.0000
+[2026-11-05 19:05:50,171][training.py][L155][INFO] Epoch[16/20] | Train Loss: 4.612 | Train Accuracy: 50.852% | Test Loss: 10.044 | Test Accuracy: 66.000% | Val AUC:0.8020 | Test AUC:0.7170 | Test Sen:0.6383 | LR:0.0000
+[2026-11-05 19:05:50,637][training.py][L155][INFO] Epoch[17/20] | Train Loss: 4.360 | Train Accuracy: 52.273% | Test Loss: 10.476 | Test Accuracy: 67.000% | Val AUC:0.8076 | Test AUC:0.7262 | Test Sen:0.7234 | LR:0.0000
+[2026-11-05 19:05:51,102][training.py][L155][INFO] Epoch[18/20] | Train Loss: 4.259 | Train Accuracy: 54.261% | Test Loss: 10.336 | Test Accuracy: 65.000% | Val AUC:0.8068 | Test AUC:0.7258 | Test Sen:0.6809 | LR:0.0000
+[2026-11-05 19:05:51,568][training.py][L155][INFO] Epoch[19/20] | Train Loss: 4.101 | Train Accuracy: 53.125% | Test Loss: 10.265 | Test Accuracy: 65.000% | Val AUC:0.8080 | Test AUC:0.7202 | Test Sen:0.5957 | LR:0.0000
