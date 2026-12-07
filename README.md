@@ -99,10 +99,10 @@ Submit every script from the repository root. Partition, GPU type and account ar
 
 ## Acknowledgments
 
-- Brain Network Transformer: X. Kan et al., *Brain Network Transformer*, NeurIPS 2022 ([code](https://github.com/Wayfear/BrainNetworkTransformer), MIT licence; see `BrainNetworkTransformer/LICENSE`).
+- Brain Network Transformer: X. Kan et al., *Brain Network Transformer*, NeurIPS 2022 ([code](https://github.com/Wayfear/BrainNetworkTransformer), MIT licence).
 - ABIDE: Autism Brain Imaging Data Exchange, preprocessed by the BNT authors.
 - The baseline pipeline (data splits, the prior-attention implementation and the nested-CV benchmark) was developed together with a collaborator.
 
 ## License
 
-This repository is released under the [MIT License](LICENSE) (© 2026 Polad Yunisov). The modified Brain Network Transformer code in `BrainNetworkTransformer/` remains under its original MIT License (© 2022 Xuan Kan); see [BrainNetworkTransformer/LICENSE](BrainNetworkTransformer/LICENSE). The ABIDE data are not included and are subject to ABIDE's own terms of use.
+Released under the [MIT License](LICENSE). The modified Brain Network Transformer code in `BrainNetworkTransformer/` keeps its original copyright (© 2022 Xuan Kan), which is listed in the same file. The ABIDE data are not included and are subject to ABIDE's own terms of use.

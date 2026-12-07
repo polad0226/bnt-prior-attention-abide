@@ -1,6 +1,6 @@
 # Changes to the original Brain Network Transformer
 
-This folder is the source of [Wayfear/BrainNetworkTransformer](https://github.com/Wayfear/BrainNetworkTransformer) (MIT licence, Kan et al., NeurIPS 2022) with the changes below. The original `readme.md` and `LICENSE` are unchanged.
+This folder is the source of [Wayfear/BrainNetworkTransformer](https://github.com/Wayfear/BrainNetworkTransformer) (MIT licence, Kan et al., NeurIPS 2022) with the changes below. The original `readme.md` is unchanged; the original MIT copyright notice is kept in the repository's root `LICENSE`.
 
 ## 1. Prior-biased attention
 
