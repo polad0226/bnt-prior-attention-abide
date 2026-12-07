@@ -19,7 +19,7 @@ class InterpretableTransformerEncoder(TransformerEncoderLayer):
                   attn_mask: Optional[Tensor], key_padding_mask: Optional[Tensor],
                   is_causal: bool = False) -> Tensor:
         # is_causal: PyTorch >= 2.0 passes it; BNT never uses a causal mask (accepted and ignored,
-        # so the same code also runs on PyTorch 1.x as in Huseyin's environment)
+        # so the same code also runs on PyTorch 1.x)
         x, weights = self.self_attn(x, x, x,
                                     attn_mask=attn_mask,
                                     key_padding_mask=key_padding_mask,

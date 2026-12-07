@@ -10,4 +10,4 @@ pos_embed_dim: 360
 use_lambda: true     # lambda * FC(i,j)
 use_mu: true         # mu * [same network]
 use_pair: false      # optional 8x8 network-pair bias
-community_path: /home/users/hdemirhan1/Projects/abide/folds/community_200.npy
+community_path: ../folds/community_200.npy

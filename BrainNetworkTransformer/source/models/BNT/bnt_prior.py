@@ -61,5 +61,5 @@ class PriorBNT(BrainNetworkTransformer):
         return self.fc(x.reshape((bz, -1)))
 
     def prior_values(self):
-        """Learned lambda and mu (layers x heads), for the analysis in task 6."""
+        """Learned lambda and mu (layers x heads), for the prior analysis."""
         return {"lambda": self.prior_lam.detach().cpu().numpy(), "mu": self.prior_mu.detach().cpu().numpy()}

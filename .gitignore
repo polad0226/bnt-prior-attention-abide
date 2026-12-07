@@ -1,0 +1,17 @@
+# data (download separately, see README)
+data/
+*.npy
+!folds/community_200.npy
+
+# local environment and job output
+env/
+logs/
+jobs/
+results_test/
+.mplconfig/
+outputs/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
